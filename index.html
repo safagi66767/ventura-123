@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="VENTURA — gamingowy projekt dla Minecraft 1.21.4.">
+  <title>VENTURA — 1.21.4</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+    :root{--bg:#080b14;--panel:#101727;--cyan:#48f5e5;--violet:#9b6cff;--muted:#9ba8bd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:#f4f7ff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 18% 18%,#183b534d,transparent 38%),radial-gradient(ellipse at 85% 45%,#4c237a35,transparent 40%),linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:2}
+    .logo{font:900 23px Orbitron,sans-serif;letter-spacing:5px}.logo span{color:var(--cyan)}
+    .navtag{font-size:11px;letter-spacing:2px;color:var(--muted);border:1px solid #ffffff20;border-radius:30px;padding:10px 15px}
+    .hero{min-height:650px;display:grid;place-items:center;text-align:center;position:relative;padding:80px 0 100px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;border:1px solid #48f5e544;background:#48f5e50c;border-radius:30px;padding:10px 16px}
+    .dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 15px var(--cyan)}
+    h1{font:900 clamp(58px,12vw,126px)/.95 Orbitron,sans-serif;letter-spacing:-5px;margin:30px 0 18px;text-shadow:0 0 45px #48f5e522}
+    h1 span{background:linear-gradient(100deg,#fff 15%,var(--cyan) 55%,var(--violet));background-clip:text;color:transparent}
+    .sub{color:var(--muted);font-size:clamp(15px,2vw,18px);line-height:1.8;max-width:570px;margin:0 auto}
+    .version{font:700 12px Orbitron,sans-serif;letter-spacing:3px;color:#c5b2ff;margin:25px 0 32px}
+    .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 25px;border-radius:8px;font-weight:800;font-size:13px;letter-spacing:1px;transition:.2s}
+    .primary{background:var(--cyan);color:#061014;box-shadow:0 0 30px #48f5e533}.primary:hover{transform:translateY(-3px);box-shadow:0 0 42px #48f5e566}
+    .secondary{border:1px solid #ffffff2b;color:#e5e9f4}.secondary:hover{border-color:var(--violet);color:#cdb8ff}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:65px;max-width:650px;width:100%}
+    .stat{background:#101727a8;border:1px solid #ffffff12;border-radius:10px;padding:20px 10px}
+    .stat strong{display:block;font:700 18px Orbitron,sans-serif;color:var(--cyan);margin-bottom:7px}.stat small{color:var(--muted);font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .section{padding:70px 0 100px}.section-title{text-align:center;font:700 24px Orbitron,sans-serif;letter-spacing:2px;margin:0 0 12px}
+    .section-desc{text-align:center;color:var(--muted);font-size:14px;margin:0 0 35px}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feature{background:linear-gradient(145deg,#121c2e,#0c1220);border:1px solid #ffffff13;border-radius:12px;padding:26px;min-height:150px}
+    .feature .ico{font-size:23px;margin-bottom:18px}.feature h3{font-size:14px;margin:0 0 9px}.feature p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+    footer{border-top:1px solid #ffffff12;padding:25px 0;color:#77849b;font-size:11px;letter-spacing:1px}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.hero{min-height:600px}.feature-grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:16px 5px}.stat strong{font-size:14px}h1{letter-spacing:-3px}.section{padding:45px 0 70px}}
+  </style>
+</head>
+<body>
+  <header class="wrap"><nav><a class="logo" href="#">VEN<span>TURA</span></a><div class="navtag">MINECRAFT • 1.21.4</div></nav></header>
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> NEXT LEVEL EXPERIENCE</div>
+        <h1><span>VENTURA</span></h1>
+        <p class="sub">Twój gamingowy projekt. Pobierz plik i sprawdź VENTURA w wersji przygotowanej dla Minecraft 1.21.4.</p>
+        <div class="version">VERSION 1.21.4</div>
+        <div class="actions">
+          <a class="btn primary" href="ventura.jar.1.21.4.jar" download>↓ &nbsp; POBIERZ PLIK</a>
+          <a class="btn secondary" href="#info">WIĘCEJ INFORMACJI &nbsp; ↘</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>1.21.4</strong><small>Wersja gry</small></div>
+          <div class="stat"><strong>JAR</strong><small>Format pliku</small></div>
+          <div class="stat"><strong>VENTURA</strong><small>Projekt</small></div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="info">
+      <h2 class="section-title">W CENTRUM AKCJI</h2>
+      <p class="section-desc">Wszystko, czego potrzebujesz, w jednym miejscu.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="ico">⚡</div><h3>VENTURA</h3><p>Dedykowana strona projektu z szybkim dostępem do pliku.</p></article>
+        <article class="feature"><div class="ico">🎮</div><h3>MINECRAFT 1.21.4</h3><p>Wersja projektu wskazana w nazwie pobieranego pliku.</p></article>
+        <article class="feature"><div class="ico">⬇</div><h3>ŁATWE POBIERANIE</h3><p>Jeden przycisk — pobierasz plik bezpośrednio ze strony.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 VENTURA</span><span>UNOFFICIAL PROJECT WEBSITE</span></div></footer>
+</body>
+</html>
